@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Classic Cotton T-Shirt",
+      "description": "Soft 100% cotton tee.",
+      "price": 499,
+      "category": "clothing",
+      "image": "/images/tshirt/default/61IrOYG-Q6L._SY741_.jpg",
+      "images": ["/images/tshirt/carousel/51EJKDKrd5L._SY741_.jpg","/images/tshirt/carousel/51NlekTJTZL._SY741_.jpg","/images/tshirt/carousel/51puOkLy+3L._SY741_.jpg","/images/tshirt/carousel/61IrOYG-Q6L._SY741_.jpg","/images/tshirt/carousel/61YlJ85Ij6L._SY741_.jpg","/images/tshirt/carousel/512ePZuAxVL._SY741_.jpg"],
+      "rating": 4.2
+    },
+    {
+      "id": 2,
+      "title": "Wireless Earbuds",
+      "description": "Bluetooth 5.3 with charging case.",
+      "price": 2499,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1590658268037-6b1c2a4a7f2b?w=600",
+      "rating": 4.4
+    },
+    {
+      "id": 3,
+      "title": "Stainless Steel Water Bottle",
+      "description": "Insulated, keeps drinks cold for 24h.",
+      "price": 799,
+      "category": "home",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600",
+      "rating": 4.1
+    },
+    {
+      "id": 4,
+      "title": "Running Shoes",
+      "description": "Lightweight, breathable daily trainers.",
+      "price": 3499,
+      "category": "footwear",
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4d7b0f9?w=600",
+      "rating": 4.6
+    },
+    {
+      "id": 5,
+      "title": "Mechanical Keyboard",
+      "description": "Hot-swappable switches, RGB.",
+      "price": 5999,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600",
+      "rating": 4.5
+    },
+    {
+      "id": 6,
+      "title": "Leather Wallet",
+      "description": "Genuine leather, slim profile.",
+      "price": 1299,
+      "category": "accessories",
+      "image": "https://images.unsplash.com/photo-1612817159949-1969f6e8f3a3?w=600",
+      "rating": 4.0
+    }
+  ]
+}

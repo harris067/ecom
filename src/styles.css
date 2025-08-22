@@ -1,0 +1,11 @@
+:root {
+  --maxw: 1200px;
+}
+
+body {
+  background: #f8f9fa;
+}
+
+.container {
+  max-width: var(--maxw);
+}
